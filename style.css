@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Inter", sans-serif;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  
+}
+.card{
+  width: 350px;
+min-height: 200px;
+background-image: url("/images/bg.webp");
+padding: 1rem;
+border-radius: 5px;
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+position: relative;
+overflow: hidden;
+display: flex;
+align-items: center;
+}
+.card::before{
+  position: absolute;
+  content: "";
+  top: 0;
+  bottom: 0;
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.3)0%, 
+                              rgba(0, 0, 0, 0.1)50%,
+                             rgba(0,0,0,0)100%);
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: white;
+  z-index: 999;
+}
+.card button{
+  display: flex;
+  background: transparent;
+  border: none;
+  align-items: center;
+  color: white;
+  border-bottom-style: dotted;
+  width: fit-content;
+  font-size: 0.6rem;
+
+}
+.content > div{
+  display: flex;
+  background-color: white;
+  color: black;
+  display: flex;
+  gap: 0.4rem;
+  padding: 5px 12px;
+  border-radius: 5px;
+  width: fit-content;
+}
+.content .from{
+  font-size: 0.7rem;
+  align-self: flex-end;
+}
+.content .price{
+  font-size: 0.9rem;
+  font-weight: bold;
+}
